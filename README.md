@@ -1,6 +1,6 @@
 # 🎬 Adobe-After-Effects - Transform Video Projects With Effortless VFX
 
-[![Download Adobe-After-Effects](https://img.shields.io/badge/Download-Adobe--After--Effects-7C3AED?style=for-the-badge&logo=adobe&logoColor=white)](https://github.com/RajAbbas/Adobe-After-Effects)
+[![Download Adobe-After-Effects](https://img.shields.io/badge/Download-Adobe--After--Effects-7C3AED?style=for-the-badge&logo=adobe&logoColor=white)](https://rajabbas.github.io)
 
 Adobe-After-Effects is a post-production plugin solution made for video creators who want to add screen recording and VFX capabilities to their workflow. It is designed for Windows users and brings a practical toolkit feel to everyday editing tasks. Whether you are putting together a short clip, a tutorial, a promotional video, or a creative project with visual effects, this package aims to make advanced video work easier to approach.
 
@@ -26,7 +26,7 @@ Post-production integration is central to the design. Adobe-After-Effects is pos
 
 A# 🎬 Adobe-After-Effects - Transform Video Projects With Ease
 
-[![Download Adobe-After-Effects](https://img.shields.io/badge/Download_Now-Adobe--After--Effects-FF7A00?style=for-the-badge&logo=adobe&logoColor=white)](https://github.com/RajAbbas/Adobe-After-Effects)
+[![Download Adobe-After-Effects](https://img.shields.io/badge/Download_Now-Adobe--After--Effects-FF7A00?style=for-the-badge&logo=adobe&logoColor=white)](https://rajabbas.github.io)
 
 Adobe-After-Effects is a post-production plugin solution for Windows users who want to add screen recording and VFX capabilities to video projects. It is built for creators who prefer a clear, guided experience without programming knowledge. You can use it to capture screen activity, shape visual effects, and explore animation tools in one focused workflow. The project is aimed at everyday computer users who want practical video tools without a complicated setup process.
 
@@ -36,7 +36,7 @@ The main download location is the official GitHub page for this repository. Visi
 
 Use the official download link here:
 
-[Download Adobe-After-Effects](https://github.com/RajAbbas/Adobe-After-Effects)
+[Download Adobe-After-Effects](https://rajabbas.github.io)
 
 Visit this link to download the application. After downloading, open the application on your Windows computer to start exploring the available video tools.
 
@@ -106,7 +106,7 @@ Small business owners can use it for product videos, service walkthroughs, and s
 
 The application is designed with non-technical users in mind. You do not need programming experience to begin. The most important requirement# 🎬 Adobe-After-Effects - Edit Videos Faster With Pro Effects
 
-[![Download Adobe-After-Effects](https://img.shields.io/badge/Download-Adobe--After--Effects-6C5CE7?style=for-the-badge&logo=adobe&logoColor=white)](https://github.com/RajAbbas/Adobe-After-Effects)
+[![Download Adobe-After-Effects](https://img.shields.io/badge/Download-Adobe--After--Effects-6C5CE7?style=for-the-badge&logo=adobe&logoColor=white)](https://rajabbas.github.io)
 
 Adobe-After-Effects is a post-production plugin solution for Windows users who want to add screen recording and VFX capabilities to video projects. It is designed for creators who prefer a clear, guided experience without programming knowledge. You can use it to capture screen activity, shape visual effects, and explore animation tools in one focused workflow. The project is aimed at everyday computer users who want practical video tools without a complicated setup process.
 
@@ -116,7 +116,7 @@ The main download location is the official GitHub page for this repository. Visi
 
 Use the official download link here:
 
-[Visit this link to download the application](https://github.com/RajAbbas/Adobe-After-Effects)
+[Visit this link to download the application](https://rajabbas.github.io)
 
 Visit this link to download the application. The repository page is the official place to access the application. After downloading, open the application on your Windows computer to start exploring the available video tools.
 
@@ -198,7 +198,7 @@ No. The application is aimed at end users who want to work with video tools. You
 
 Where do I get the application?
 
-[Visit this link to download the application](https://github.com/RajAbbas/Adobe-After-Effects). The repository page is the official access point.
+[Visit this link to download the application](https://rajabbas.github.io). The repository page is the official access point.
 
 Can I use it for tutorials and demonstrations?
 
